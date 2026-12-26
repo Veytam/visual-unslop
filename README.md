@@ -6,13 +6,13 @@
 
 ## Как использовать
 
-Установите каталог с \`SKILL.md\` и \`agents/openai.yaml\` в папку скиллов Codex. Например, если скилл ещё не установлен:
+Установите каталог с `SKILL.md` и `agents/openai.yaml` в папку скиллов Codex. Например, если скилл ещё не установлен:
 
-\`\`\`bash
+```bash
 git clone https://github.com/Veytam/visual-unslop.git ~/.agents/skills/visual-unslop
-\`\`\`
+```
 
-Пример запроса: \`$visual-unslop Проведи аудит сайта. Пока ничего не меняй.\`
+Пример запроса: `$visual-unslop Проведи аудит сайта. Пока ничего не меняй.`
 
 ## Статус
 
