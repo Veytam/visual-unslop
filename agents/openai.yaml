@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Unslop"
+  short_description: "Создание и бережный аудит визуальных проектов"
+  default_prompt: "Примени $visual-unslop к проекту с учётом брифа и носителя."
